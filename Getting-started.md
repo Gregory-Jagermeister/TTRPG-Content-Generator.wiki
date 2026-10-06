@@ -31,7 +31,7 @@ Type `@` and part of a generator's name, then pick it: a result replaces what yo
 
 - Each suggestion has a second line saying what it is (*Starter set · Dwarvish names*).
 - `@tavern` finds `@InnsTaverns`: the search reads the second line too.
-- Another plugin also uses `@`? Change the trigger in **Settings › General** (for example to `;;`).
+- Change the Inline trigger in the plugin's settings (or search "trigger" in Settings), for example to ;;.
 - Writing a pattern? Then `@` writes the generator's key instead of a result. See [[The @ list in patterns]].
 
 ## 4. Starter sets (names)
